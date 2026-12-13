@@ -1,0 +1,15 @@
+t=4s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=5s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=6s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=7s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=8s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=9s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=10s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=11s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=12s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=13s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=14s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=19  CHECK-DEVICE  AI-offline
+t=15s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=16s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=17s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline
+t=18s  L=FAULT (zone 0)  R=clear  H=clear  frames/s=20  CHECK-DEVICE  AI-offline

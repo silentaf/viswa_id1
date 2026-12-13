@@ -1,0 +1,155 @@
+{"msg": "VisionAid live - logging to /home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/design/pi/results_pi5/unoq_live/20261214_000050", "t": 0.0, "type": "info"}
+{"serial": "tcp:192.168.0.59", "camera": "usb2", "no_imu": true, "sensors": 3, "ir_right": true, "ir_left": true, "imu_axis": "x", "lang": "en", "pothole": false, "pothole_period": 1.0, "no_audio": false, "no_gpio": false, "height": 1.3, "logs": "results_pi5/unoq_live", "duration": 0, "show": true, "record": "../../video/clips/dashboard_000049.mp4", "models": "/home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/tools/models", "speech_read_priority": true, "t": 0.0001, "type": "config"}
+{"msg": "link       UNO Q relay 192.168.0.59:5555 (heartbeat over the same link)", "t": 0.1524, "type": "info"}
+{"msg": "camera     OK", "t": 0.3681, "type": "info"}
+{"msg": "audio      pw-play", "t": 0.3683, "type": "info"}
+{"synthesised": 0, "s": 0.0, "t": 1.9549, "type": "speech_warmup"}
+{"prio": 1, "text": "VisionAid ready.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 4.7, "t": 2.2609, "type": "speech"}
+{"ms": 79.2, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 320.1, "t": 43.0743, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 91.1, "t": 43.0866, "type": "speech"}
+{"ms": 54.6, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 251.5, "t": 43.6111, "type": "detect"}
+{"ms": 70.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 228.6, "t": 44.7762, "type": "detect"}
+{"ms": 62.8, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 170.7, "t": 45.309, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 103.2, "t": 45.3496, "type": "speech"}
+{"ms": 72.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 393.9, "t": 46.7461, "type": "detect"}
+{"ms": 72.7, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 155.9, "t": 48.3044, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 93.8, "t": 48.3253, "type": "speech"}
+{"ms": 56.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 247.0, "t": 50.1792, "type": "detect"}
+{"ms": 60.6, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 176.7, "t": 50.7365, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 80.5, "t": 50.757, "type": "speech"}
+{"ms": 69.8, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 238.6, "t": 51.9845, "type": "detect"}
+{"ms": 57.9, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 199.9, "t": 52.5392, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 386.8, "t": 52.8681, "type": "speech"}
+{"ms": 76.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 175.1, "t": 53.1274, "type": "detect"}
+{"ms": 59.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 94.3, "t": 53.6669, "type": "detect"}
+{"ms": 58.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 18.7, "t": 54.1916, "type": "detect"}
+{"ms": 57.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 2.5, "t": 54.736, "type": "detect"}
+{"ms": 52.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 551.9, "t": 55.2807, "type": "detect"}
+{"ms": 57.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 468.9, "t": 55.8053, "type": "detect"}
+{"ms": 57.4, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 401.4, "t": 56.3403, "type": "detect"}
+{"ms": 60.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 403.2, "t": 56.9633, "type": "detect"}
+{"ms": 28.0, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 259.2, "t": 58.5947, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 95.1, "t": 58.6621, "type": "speech"}
+{"ms": 45.6, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 318.2, "t": 59.2396, "type": "detect"}
+{"ms": 40.9, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 258.1, "t": 59.797, "type": "detect"}
+{"ms": 68.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 44.6, "t": 62.5913, "type": "detect"}
+{"ms": 60.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 573.6, "t": 63.1126, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 84.4, "t": 63.1364, "type": "speech"}
+{"ms": 57.3, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 528.9, "t": 63.6727, "type": "detect"}
+{"ms": 61.7, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 497.5, "t": 64.2357, "type": "detect"}
+{"ms": 56.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 414.0, "t": 64.7824, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1618.4, "t": 65.2342, "type": "speech"}
+{"ms": 57.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 209.1, "t": 66.362, "type": "detect"}
+{"ms": 64.9, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 327.2, "t": 67.0711, "type": "detect"}
+{"ms": 61.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 264.5, "t": 67.6123, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 85.2, "t": 67.6362, "type": "speech"}
+{"ms": 73.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 234.3, "t": 70.5833, "type": "detect"}
+{"ms": 55.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 170.2, "t": 71.1069, "type": "detect"}
+{"ms": 57.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 484.2, "t": 72.0212, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 78.0, "t": 72.0425, "type": "speech"}
+{"ms": 74.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 276.5, "t": 73.0423, "type": "detect"}
+{"ms": 73.6, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 249.6, "t": 73.599, "type": "detect"}
+{"ms": 69.8, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 416.4, "t": 92.3716, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 110.5, "t": 92.4125, "type": "speech"}
+{"ms": 61.0, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 387.7, "t": 92.9247, "type": "detect"}
+{"ms": 75.2, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 418.6, "t": 93.5715, "type": "detect"}
+{"ms": 64.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 376.8, "t": 94.1204, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1715.9, "t": 94.5833, "type": "speech"}
+{"ms": 61.0, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 234.3, "t": 95.1715, "type": "detect"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 150.0146, "type": "speech"}
+{"ms": 254.1, "n": 0, "labels": null, "text": "", "img_age_ms": 31.5, "t": 150.2673, "type": "ocr"}
+{"prio": 2, "text": "No text found.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 748.7, "t": 150.768, "type": "speech"}
+{"ms": 228.8, "n": 0, "labels": null, "text": "", "img_age_ms": 415.2, "t": 151.8181, "type": "ocr"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 382.6, "t": 151.974, "type": "speech"}
+{"prio": 2, "text": "No text found.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1083.7, "t": 152.6735, "type": "speech"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.3, "t": 156.5064, "type": "speech"}
+{"ms": 270.8, "n": 0, "labels": null, "text": "", "img_age_ms": 533.1, "t": 156.7763, "type": "ocr"}
+{"prio": 2, "text": "No text found.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 712.4, "t": 157.2184, "type": "speech"}
+{"ms": 25.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 383.0, "t": 160.5812, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 88.6, "t": 160.6447, "type": "speech"}
+{"lang": "hi", "t": 163.4111, "type": "mode"}
+{"prio": 1, "text": "हिंदी।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 163.4123, "type": "speech"}
+{"lang": "en", "t": 168.7124, "type": "mode"}
+{"prio": 1, "text": "English.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 168.7135, "type": "speech"}
+{"lang": "hi", "t": 171.7093, "type": "mode"}
+{"prio": 1, "text": "हिंदी।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 171.7104, "type": "speech"}
+{"lang": "en", "t": 175.2588, "type": "mode"}
+{"prio": 1, "text": "English.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.1, "t": 175.2598, "type": "speech"}
+{"lang": "hi", "t": 175.9104, "type": "mode"}
+{"prio": 1, "text": "हिंदी।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 105.3, "t": 176.018, "type": "speech"}
+{"prio": 2, "text": "पढ़ रहा हूँ।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 180.296, "type": "speech"}
+{"ms": 162.2, "n": 0, "labels": null, "text": "", "img_age_ms": 321.6, "t": 180.4569, "type": "ocr"}
+{"prio": 2, "text": "कोई लिखावट नहीं मिली।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1046.5, "t": 181.3415, "type": "speech"}
+{"ms": 271.7, "n": 0, "labels": null, "text": "", "img_age_ms": 489.0, "t": 181.933, "type": "ocr"}
+{"prio": 2, "text": "पढ़ रहा हूँ।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1173.4, "t": 182.8373, "type": "speech"}
+{"prio": 2, "text": "कोई लिखावट नहीं मिली।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2225.1, "t": 183.8893, "type": "speech"}
+{"ms": 158.2, "n": 0, "labels": null, "text": "", "img_age_ms": 424.6, "t": 185.3605, "type": "ocr"}
+{"prio": 2, "text": "पढ़ रहा हूँ।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 196.9, "t": 185.3998, "type": "speech"}
+{"prio": 2, "text": "कोई लिखावट नहीं मिली।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1271.7, "t": 186.4802, "type": "speech"}
+{"count": 1, "t": 189.636, "type": "fall"}
+{"prio": 0, "text": "गिरने का पता चला। क्या आप ठीक हैं?", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 189.6373, "type": "speech"}
+{"ms": 246.5, "n": 24, "labels": null, "text": "LAPCARE 21 8in1Multiport", "img_age_ms": 218.5, "t": 190.0379, "type": "ocr"}
+{"prio": 2, "text": "पढ़ रहा हूँ।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2336.3, "t": 192.1317, "type": "speech"}
+{"prio": 2, "text": "LAPCARE 21 8in1Multiport", "lang": "en", "synth_ms": 119.5, "cached": false, "trigger_to_audio_ms": 3540.3, "t": 193.3397, "type": "speech"}
+{"prio": 2, "text": "पढ़ रहा हूँ।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 199.3583, "type": "speech"}
+{"ms": 293.0, "n": 26, "labels": null, "text": "LAPCARE 21 8 in 1Multiport", "img_age_ms": 184.2, "t": 199.6503, "type": "ocr"}
+{"prio": 2, "text": "LAPCARE 21 8 in 1Multiport", "lang": "en", "synth_ms": 195.4, "cached": false, "trigger_to_audio_ms": 1299.3, "t": 200.6568, "type": "speech"}
+{"ms": 54.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 211.9, "t": 203.6475, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 74.5, "t": 203.6683, "type": "speech"}
+{"ms": 54.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 142.1, "t": 204.17, "type": "detect"}
+{"ms": 26.0, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 525.2, "t": 205.73, "type": "detect"}
+{"ms": 26.4, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 18.3, "t": 222.0177, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 91.8, "t": 222.0841, "type": "speech"}
+{"ms": 59.8, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 554.4, "t": 222.5873, "type": "detect"}
+{"count": 2, "t": 284.2815, "type": "fall"}
+{"prio": 0, "text": "गिरने का पता चला। क्या आप ठीक हैं?", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 284.2825, "type": "speech"}
+{"ms": 26.2, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 259.2, "t": 299.6645, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 112.4, "t": 299.7515, "type": "speech"}
+{"ms": 28.1, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 103.9, "t": 357.7082, "type": "detect"}
+{"ms": 62.7, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 185.6, "t": 358.428, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 89.2, "t": 358.4554, "type": "speech"}
+{"ms": 67.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 219.6, "t": 359.0719, "type": "detect"}
+{"ms": 75.2, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 180.8, "t": 359.6564, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, बाईं ओर, पास में", "age_s": 2.04, "t": 361.0452, "type": "speech_dropped"}
+{"ms": 60.2, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 396.5, "t": 382.0318, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 81.1, "t": 382.0536, "type": "speech"}
+{"ms": 65.3, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 541.7, "t": 383.4225, "type": "detect"}
+{"ok": false, "t": 389.4836, "type": "link"}
+{"prio": 0, "text": "सुरक्षा यूनिट जवाब नहीं दे रही। छड़ी का उपयोग करें।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 389.4847, "type": "speech"}
+{"ok": true, "t": 389.5522, "type": "link"}
+{"prio": 1, "text": "सुरक्षा यूनिट जुड़ गई।", "age_s": 3.5, "t": 393.0538, "type": "speech_dropped"}
+{"ms": 69.6, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 123.0, "t": 397.3704, "type": "detect"}
+{"ms": 24.2, "n": 0, "labels": [], "text": null, "img_age_ms": 208.6, "t": 427.4105, "type": "detect"}
+{"ms": 59.6, "n": 0, "labels": [], "text": null, "img_age_ms": 170.9, "t": 428.009, "type": "detect"}
+{"ms": 57.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 91.3, "t": 428.5382, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 77.6, "t": 428.5587, "type": "speech"}
+{"ms": 61.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 18.4, "t": 429.0768, "type": "detect"}
+{"ms": 65.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 61.7, "t": 429.7032, "type": "detect"}
+{"ms": 59.8, "n": 0, "labels": [], "text": null, "img_age_ms": 105.7, "t": 430.352, "type": "detect"}
+{"ms": 69.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 18.4, "t": 430.8993, "type": "detect"}
+{"ms": 62.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 530.5, "t": 431.4052, "type": "detect"}
+{"ms": 24.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 575.5, "t": 438.5761, "type": "detect"}
+{"ms": 66.3, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 91.7, "t": 439.3338, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, बाईं ओर, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 117.3, "t": 439.3884, "type": "speech"}
+{"ms": 68.9, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 138.4, "t": 439.9855, "type": "detect"}
+{"ms": 64.2, "n": 2, "labels": ["person", "bench"], "text": null, "img_age_ms": 22.1, "t": 440.4939, "type": "detect"}
+{"ms": 64.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 17.3, "t": 441.058, "type": "detect"}
+{"ms": 58.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 525.8, "t": 441.5598, "type": "detect"}
+{"prio": 1, "text": "बेंच, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1809.1, "t": 442.2394, "type": "speech"}
+{"ms": 72.3, "n": 2, "labels": ["person", "bench"], "text": null, "img_age_ms": 337.3, "t": 444.3982, "type": "detect"}
+{"ms": 60.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 417.6, "t": 447.4598, "type": "detect"}
+{"ms": 64.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 253.9, "t": 449.0944, "type": "detect"}
+{"ms": 74.8, "n": 0, "labels": [], "text": null, "img_age_ms": 301.4, "t": 461.7526, "type": "detect"}
+{"ms": 58.1, "n": 0, "labels": [], "text": null, "img_age_ms": 242.6, "t": 462.2855, "type": "detect"}
+{"ms": 57.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 30.1, "t": 468.0631, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 77.9, "t": 468.0848, "type": "speech"}
+{"ms": 58.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 565.0, "t": 468.5993, "type": "detect"}
+{"ms": 60.0, "n": 0, "labels": [], "text": null, "img_age_ms": 56.7, "t": 507.6995, "type": "detect"}
+{"ms": 26.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 69.3, "t": 549.0729, "type": "detect"}
+{"ms": 25.0, "n": 0, "labels": [], "text": null, "img_age_ms": 555.8, "t": 560.3581, "type": "detect"}
+{"ms": 62.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 274.4, "t": 585.9467, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 83.7, "t": 585.9686, "type": "speech"}
+{"ok": false, "t": 604.209, "type": "link"}
+{"prio": 0, "text": "सुरक्षा यूनिट जवाब नहीं दे रही। छड़ी का उपयोग करें।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.3, "t": 604.2103, "type": "speech"}
+{"frames_good": 11925, "frames_bad": 0, "t": 890.8523, "type": "stop"}
+{"msg": "stopped: 11925 good frames, 0 bad", "t": 890.8525, "type": "info"}

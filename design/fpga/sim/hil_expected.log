@@ -1,0 +1,10 @@
+commanded  300 mm  echo  1749 us  FPGA  300 mm  error   0 mm  motor           on
+commanded  500 mm  echo  2915 us  FPGA  500 mm  error   0 mm  motor           on
+commanded  800 mm  echo  4665 us  FPGA  800 mm  error   0 mm  motor           on
+commanded 1000 mm  echo  5831 us  FPGA 1000 mm  error   0 mm  motor           on
+commanded 1500 mm  echo  8746 us  FPGA 1500 mm  error   0 mm  motor           on
+commanded 2000 mm  echo 11662 us  FPGA 2000 mm  error   0 mm  motor           on
+commanded 2500 mm  echo 14577 us  FPGA 2500 mm  error   0 mm  motor           on
+commanded 2900 mm  echo 16910 us  FPGA 2900 mm  error   0 mm  motor           on
+HIL EXPECTATION: every distance within +-1 mm (0 failures)
+tb/tb_hil.v:35: $finish called at 1502284768182 (1ps)

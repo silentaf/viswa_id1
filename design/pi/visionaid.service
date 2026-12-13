@@ -1,0 +1,17 @@
+# Auto-start VisionAid at boot (for the wearable demo, no keyboard / screen).
+#   sudo cp visionaid.service /etc/systemd/system/ && sudo systemctl enable --now visionaid
+#   Edit User= and the paths if your user or folder differ.
+[Unit]
+Description=VisionAid AI path (Raspberry Pi 5)
+After=sound.target bluetooth.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/visionaid/design/pi
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+ExecStart=/bin/bash /home/pi/visionaid/design/pi/run_live.sh --pothole
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

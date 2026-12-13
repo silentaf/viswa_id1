@@ -1,0 +1,19 @@
+{"msg": "VisionAid live - logging to /home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/design/pi/results_pi5/unoq_live/20261213_200738", "t": 0.0001, "type": "info"}
+{"serial": "tcp:192.168.0.59", "camera": "usb0", "no_imu": true, "imu_axis": "x", "lang": "en", "pothole": false, "pothole_period": 1.0, "no_audio": false, "no_gpio": false, "height": 1.3, "logs": "../pi/results_pi5/unoq_live", "duration": 40.0, "models": "/home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/tools/models", "t": 0.0002, "type": "config"}
+{"msg": "link       UNO Q relay 192.168.0.59:5555 (heartbeat over the same link)", "t": 0.1734, "type": "info"}
+{"msg": "camera     OK", "t": 0.2682, "type": "info"}
+{"msg": "audio      pw-play", "t": 0.2685, "type": "info"}
+{"synthesised": 0, "s": 0.0, "t": 1.7797, "type": "speech_warmup"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 696.9, "cached": false, "trigger_to_audio_ms": 699.3, "t": 2.7999, "type": "speech"}
+{"prio": 1, "text": "VisionAid ready.", "age_s": 3.89, "t": 5.9861, "type": "speech_dropped"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 6.1748, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 10.2386, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.4, "t": 14.3031, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.3, "t": 18.3136, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 22.3205, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.3, "t": 26.3308, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.3, "t": 30.3973, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.3, "t": 34.4047, "type": "speech"}
+{"prio": 0, "text": "Check device: left and right and head sensor.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 38.4152, "type": "speech"}
+{"frames_good": 836, "frames_bad": 0, "t": 42.1126, "type": "stop"}
+{"msg": "stopped: 836 good frames, 0 bad", "t": 42.1126, "type": "info"}

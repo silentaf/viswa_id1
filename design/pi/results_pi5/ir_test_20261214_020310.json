@@ -1,0 +1,15 @@
+{
+ "kind": "ir",
+ "log": "board_monitor_irtest_20261213_235321.log",
+ "when": "2026-12-14 02:03",
+ "status_lines": 69,
+ "note": "",
+ "method": "Hand passed in front of the IR module; the board timestamps the IR output edge in an interrupt and the motor output write (board micros()). Episodes counted from 1 Hz status lines.",
+ "passes_made": 10,
+ "episodes_logged": 9,
+ "edge_to_motor_us": {
+  "max": 1246,
+  "n": 13,
+  "mean": 510.2
+ }
+}

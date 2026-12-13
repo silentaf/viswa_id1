@@ -1,0 +1,69 @@
+t=85s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=86s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=87s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=88s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=89s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=90s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=91s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=92s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=93s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=19  AI-offline  IRedge->motor_us max=359 mean=359 n=1  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=94s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=95s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=96s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=150 mean=150 n=1  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=97s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=98s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=99s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=703 mean=703 n=1  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=100s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=101s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=102s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=485 mean=485 n=1  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=103s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=104s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=105s  L=IR-clear (zone 0)  R=IR-OBSTACLE  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=1246 mean=1246 n=1  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=106s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=107s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=108s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=19  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=109s  L=IR-OBSTACLE (zone 3)  R=IR-clear  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=546 mean=546 n=1  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=110s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=111s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=112s  L=IR-OBSTACLE (zone 3)  R=IR-clear  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=1166 mean=624 n=2  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=113s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=114s  L=IR-OBSTACLE (zone 3)  R=IR-clear  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=849 mean=849 n=1  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=115s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=116s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=117s  L=IR-OBSTACLE (zone 3)  R=IR-clear  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=838 mean=338 n=3  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=118s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=119s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=120s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  IRedge->motor_us max=33 mean=33 n=1  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=121s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=122s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=123s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=124s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=19  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=125s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=126s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.07 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=127s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=128s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=129s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=130s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=131s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=132s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=133s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=134s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=135s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=136s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=137s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=138s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=139s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=140s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.07 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=141s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=19  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=142s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=143s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.09 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=144s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=145s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=146s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.05 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=147s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=148s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=149s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=150s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=151s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.06 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=152s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.07 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0
+t=153s  L=IR-clear (zone 0)  R=IR-clear  H=clear  frames/s=20  AI-offline  | IMU=ok gmax=1.07 falls=0  OX=absent  OLED=ok  i2c=[3C 68] ox_id=0

@@ -1,0 +1,12 @@
+{
+ "kind": "fall",
+ "log": "board_monitor_finaltest_20261214_022401.log",
+ "when": "2026-12-14 02:34",
+ "status_lines": 634,
+ "note": "10 drops cancelled with the button + 1 drop left unanswered for the SOS test; non-fall moves not done in this session",
+ "method": "MPU6050 module dropped onto a pillow and left still; fall = free fall (< 0.6 g, >= 80 ms), impact (> 1.6 g within 0.5 s), then lying still for 1.5 s, decided on the UNO Q MCU. Counts read from the board's own fall counter.",
+ "drops_made": 11,
+ "falls_detected": 9,
+ "nonfall_moves": null,
+ "false_alarms": null
+}

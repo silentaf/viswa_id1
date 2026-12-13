@@ -1,0 +1,4 @@
+name: VisionAid bench
+description: "VisionAid safety-island backup firmware in BENCH mode (board-only test; output on the serial monitor)."
+icon: 🦯
+bricks: []

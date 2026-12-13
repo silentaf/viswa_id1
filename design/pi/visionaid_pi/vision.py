@@ -76,3 +76,29 @@ def hazards(dets):
     """Only mobility-relevant detections, largest (closest-looking) first."""
     h = [dict(d, spoken=HAZARDS[d['label']]) for d in dets if d['label'] in HAZARDS]
     return sorted(h, key=lambda d: -d['area'])
+
+
+class PotholeDetector(Detector):
+    """Our fine-tuned YOLO11n pothole model (training/results/pothole_yolo11n.onnx).
+    YOLO11 output is [1, 4 + n_classes, 8400] with no objectness column (unlike YOLOv5), one class here."""
+
+    def detect(self, bgr):
+        t0 = time.perf_counter()
+        img, r, dx, dy = self._letterbox(bgr)
+        x = img[:, :, ::-1].transpose(2, 0, 1)[None].astype(np.float32) / 255.0
+        out = self.sess.run(None, {self.inp: np.ascontiguousarray(x.astype(self.dtype))})[0][0].astype(np.float32).T
+        score = out[:, 4]
+        keep = score > self.conf
+        out, score = out[keep], score[keep]
+        boxes = [[(cx - w / 2 - dx) / r, (cy - h / 2 - dy) / r, w / r, h / r] for (cx, cy, w, h) in out[:, :4]]
+        idx = cv2.dnn.NMSBoxes(boxes, score.tolist(), self.conf, self.iou) if boxes else []
+        H, W = bgr.shape[:2]
+        dets = []
+        for i in np.array(idx).reshape(-1):
+            bx, by, bw, bh = boxes[i]
+            cxn = (bx + bw / 2) / W
+            side = 'left' if cxn < 1 / 3 else ('right' if cxn > 2 / 3 else 'ahead')
+            dets.append({'label': 'pothole', 'spoken': 'pothole', 'score': float(score[i]),
+                         'box': (int(bx), int(by), int(bx + bw), int(by + bh)), 'side': side,
+                         'area': float(bw * bh) / (H * W)})
+        return sorted(dets, key=lambda d: -d['area']), {'total_ms': (time.perf_counter() - t0) * 1e3}

@@ -1,0 +1,271 @@
+{"msg": "VisionAid live - logging to /home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/design/pi/results_pi5/unoq_live/20261214_010908", "t": 0.0, "type": "info"}
+{"serial": "tcp:192.168.0.59", "camera": "usb0", "no_imu": true, "sensors": 1, "ir_left": true, "imu_axis": "x", "lang": "en", "pothole": false, "pothole_period": 1.0, "no_audio": false, "no_gpio": false, "height": 1.3, "logs": "results_pi5/unoq_live", "duration": 0, "show": true, "record": "../../video/clips/dashboard_010908.mp4", "models": "/home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/tools/models", "t": 0.0001, "type": "config"}
+{"msg": "link       UNO Q relay 192.168.0.59:5555 (heartbeat over the same link)", "t": 0.1942, "type": "info"}
+{"msg": "camera     OK", "t": 0.2753, "type": "info"}
+{"msg": "audio      pw-play", "t": 0.2756, "type": "info"}
+{"synthesised": 0, "s": 0.0, "t": 1.9494, "type": "speech_warmup"}
+{"prio": 1, "text": "VisionAid ready.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2.9, "t": 2.3321, "type": "speech"}
+{"ms": 33.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 175.1, "t": 9.9633, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 35.5, "t": 9.9662, "type": "speech"}
+{"ms": 31.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 188.7, "t": 10.5751, "type": "detect"}
+{"ms": 31.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 157.9, "t": 12.809, "type": "detect"}
+{"ms": 29.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 58.1, "t": 13.3065, "type": "detect"}
+{"ms": 30.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 61.4, "t": 13.8429, "type": "detect"}
+{"ms": 30.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 173.3, "t": 14.3551, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 53.3, "t": 14.3784, "type": "speech"}
+{"ms": 27.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 83.2, "t": 14.8583, "type": "detect"}
+{"ms": 28.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 65.1, "t": 15.3769, "type": "detect"}
+{"ms": 30.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 40.0, "t": 15.9543, "type": "detect"}
+{"ms": 30.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 25.1, "t": 16.4716, "type": "detect"}
+{"ms": 30.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 46.9, "t": 18.9576, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 72.1, "t": 18.9986, "type": "speech"}
+{"ms": 33.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 165.6, "t": 19.4786, "type": "detect"}
+{"ms": 26.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 185.5, "t": 22.1558, "type": "detect"}
+{"ms": 28.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 103.4, "t": 22.6757, "type": "detect"}
+{"ms": 27.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 76.8, "t": 23.1804, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.7, "t": 23.1934, "type": "speech"}
+{"ms": 31.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 30.0, "t": 23.7378, "type": "detect"}
+{"ms": 33.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 0.6, "t": 24.2419, "type": "detect"}
+{"ms": 30.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 166.6, "t": 24.8046, "type": "detect"}
+{"ms": 28.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 60.4, "t": 26.9602, "type": "detect"}
+{"ms": 27.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 188.2, "t": 27.4871, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.8, "t": 27.5007, "type": "speech"}
+{"ms": 28.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 115.0, "t": 28.0152, "type": "detect"}
+{"ms": 28.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 190.7, "t": 30.5549, "type": "detect"}
+{"ms": 26.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 68.8, "t": 31.1631, "type": "detect"}
+{"ms": 26.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 113.6, "t": 33.5359, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.5, "t": 33.55, "type": "speech"}
+{"ms": 30.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 169.4, "t": 34.1363, "type": "detect"}
+{"ms": 27.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 81.0, "t": 34.64, "type": "detect"}
+{"ms": 27.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 136.6, "t": 35.2273, "type": "detect"}
+{"ms": 27.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 88.6, "t": 35.7797, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 75.8, "t": 47.2164, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 27.6, "t": 47.2198, "type": "speech"}
+{"ms": 26.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 191.5, "t": 47.7338, "type": "detect"}
+{"ms": 30.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 155.5, "t": 156.795, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.6, "t": 156.8054, "type": "speech"}
+{"ms": 27.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 85.2, "t": 157.3225, "type": "detect"}
+{"ms": 28.1, "n": 0, "labels": [], "text": null, "img_age_ms": 17.8, "t": 158.7513, "type": "detect"}
+{"ms": 27.0, "n": 0, "labels": [], "text": null, "img_age_ms": 29.8, "t": 159.933, "type": "detect"}
+{"ms": 28.5, "n": 0, "labels": [], "text": null, "img_age_ms": 18.8, "t": 160.4544, "type": "detect"}
+{"ms": 33.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 18.7, "t": 177.0094, "type": "detect"}
+{"ms": 26.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 138.0, "t": 177.8862, "type": "detect"}
+{"ms": 27.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 109.5, "t": 184.7186, "type": "detect"}
+{"ms": 33.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 91.5, "t": 185.4711, "type": "detect"}
+{"ms": 27.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 35.5, "t": 185.9762, "type": "detect"}
+{"ms": 28.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 172.8, "t": 186.5145, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.6, "t": 186.5271, "type": "speech"}
+{"ms": 38.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 180.3, "t": 236.8818, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 98.3, "t": 236.9411, "type": "speech"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 243.9898, "type": "speech"}
+{"ms": 243.5, "n": 26, "labels": null, "text": "LAPCARE 21 8in 1 Muitiport", "img_age_ms": 98.9, "t": 244.2322, "type": "ocr"}
+{"ms": 400.5, "n": 25, "labels": null, "text": "LAPCARE 21 8in 1Multiport", "img_age_ms": 178.6, "t": 244.6328, "type": "ocr"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 558.2, "t": 244.7003, "type": "speech"}
+{"prio": 2, "text": "LAPCARE 21 8in 1 Muitiport", "lang": "en", "synth_ms": 205.5, "cached": false, "trigger_to_audio_ms": 1594.7, "t": 245.5836, "type": "speech"}
+{"prio": 2, "text": "LAPCARE 21 8in 1Multiport", "lang": "en", "synth_ms": 85.6, "cached": false, "trigger_to_audio_ms": 3925.6, "t": 248.0676, "type": "speech"}
+{"ms": 24.9, "n": 0, "labels": [], "text": null, "img_age_ms": 106.2, "t": 257.7085, "type": "detect"}
+{"ms": 26.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 25.5, "t": 258.2264, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.5, "t": 258.2406, "type": "speech"}
+{"ms": 168.2, "n": 5, "labels": null, "text": "8 UNO", "img_age_ms": 172.5, "t": 258.5147, "type": "ocr"}
+{"ms": 498.8, "n": 12, "labels": null, "text": "8 ARDUIN UNO", "img_age_ms": 140.3, "t": 259.0136, "type": "ocr"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2059.1, "t": 260.4061, "type": "speech"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2632.5, "t": 261.0772, "type": "speech"}
+{"prio": 2, "text": "8 UNO", "lang": "en", "synth_ms": 30.0, "cached": false, "trigger_to_audio_ms": 3454.2, "t": 261.801, "type": "speech"}
+{"prio": 2, "text": "8 ARDUIN UNO", "lang": "en", "synth_ms": 50.2, "cached": false, "trigger_to_audio_ms": 4224.1, "t": 262.6689, "type": "speech"}
+{"ms": 28.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 10.3, "t": 264.2728, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 112.4, "t": 264.7712, "type": "detect"}
+{"ms": 22.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 44.5, "t": 265.2725, "type": "detect"}
+{"ms": 22.5, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 191.5, "t": 265.785, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 71.1, "t": 265.8344, "type": "speech"}
+{"ms": 25.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 104.6, "t": 266.2957, "type": "detect"}
+{"ms": 23.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 108.6, "t": 267.0296, "type": "detect"}
+{"ms": 25.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 79.2, "t": 267.6027, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1645.2, "t": 267.9165, "type": "speech"}
+{"ms": 25.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 79.3, "t": 268.135, "type": "detect"}
+{"ms": 155.5, "n": 11, "labels": null, "text": "ARDUINO UNO", "img_age_ms": 58.5, "t": 268.8442, "type": "ocr"}
+{"ms": 81.9, "n": 0, "labels": [], "text": null, "img_age_ms": 59.8, "t": 268.9754, "type": "detect"}
+{"ms": 77.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 75.1, "t": 269.5148, "type": "detect"}
+{"ms": 28.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 174.9, "t": 269.9705, "type": "detect"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1303.9, "t": 269.9933, "type": "speech"}
+{"ms": 25.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 90.9, "t": 270.4788, "type": "detect"}
+{"prio": 2, "text": "ARDUINO UNO", "lang": "en", "synth_ms": 49.8, "cached": false, "trigger_to_audio_ms": 2040.4, "t": 270.7294, "type": "speech"}
+{"ms": 36.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 162.6, "t": 271.0928, "type": "detect"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 92.1, "t": 271.6113, "type": "detect"}
+{"ms": 24.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 92.0, "t": 272.1422, "type": "detect"}
+{"ms": 24.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 66.7, "t": 272.7172, "type": "detect"}
+{"ms": 25.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 6.2, "t": 273.2254, "type": "detect"}
+{"ms": 26.2, "n": 0, "labels": [], "text": null, "img_age_ms": 50.7, "t": 273.8349, "type": "detect"}
+{"ms": 22.9, "n": 0, "labels": [], "text": null, "img_age_ms": 56.6, "t": 274.4377, "type": "detect"}
+{"ms": 24.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 37.0, "t": 274.9519, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.6, "t": 274.9684, "type": "speech"}
+{"ms": 22.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 156.6, "t": 275.4691, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 91.9, "t": 275.9748, "type": "detect"}
+{"ms": 24.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 49.2, "t": 276.4953, "type": "detect"}
+{"ms": 28.7, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 151.8, "t": 277.0027, "type": "detect"}
+{"ms": 24.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 143.0, "t": 277.522, "type": "detect"}
+{"ms": 25.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 53.1, "t": 278.0324, "type": "detect"}
+{"ms": 26.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 4.3, "t": 278.5532, "type": "detect"}
+{"ms": 27.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 170.4, "t": 279.0846, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.5, "t": 279.0978, "type": "speech"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 103.6, "t": 279.6212, "type": "detect"}
+{"ms": 24.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 166.3, "t": 280.2094, "type": "detect"}
+{"ms": 152.3, "n": 0, "labels": null, "text": "", "img_age_ms": 144.2, "t": 280.5146, "type": "ocr"}
+{"ms": 117.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 158.9, "t": 280.9013, "type": "detect"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 824.2, "t": 281.187, "type": "speech"}
+{"ms": 36.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 111.9, "t": 281.335, "type": "detect"}
+{"prio": 2, "text": "No text found.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1491.7, "t": 281.8544, "type": "speech"}
+{"ms": 28.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 148.3, "t": 281.9265, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 61.9, "t": 282.4367, "type": "detect"}
+{"ms": 24.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 48.7, "t": 282.9557, "type": "detect"}
+{"ms": 26.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 184.5, "t": 283.4934, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.5, "t": 283.5077, "type": "speech"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 53.8, "t": 284.0928, "type": "detect"}
+{"ms": 27.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 19.3, "t": 284.6643, "type": "detect"}
+{"ms": 25.8, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 157.4, "t": 285.1975, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 442.1, "t": 285.6147, "type": "speech"}
+{"ms": 24.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 157.0, "t": 285.7281, "type": "detect"}
+{"ms": 25.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 77.4, "t": 286.249, "type": "detect"}
+{"ms": 22.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 99.9, "t": 286.8011, "type": "detect"}
+{"ms": 23.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 47.1, "t": 287.3488, "type": "detect"}
+{"ms": 24.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 159.2, "t": 287.8619, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.7, "t": 287.8789, "type": "speech"}
+{"ms": 291.1, "n": 14, "labels": null, "text": "BOT SI 3S N340", "img_age_ms": 66.8, "t": 288.2044, "type": "ocr"}
+{"ms": 114.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 190.9, "t": 288.5168, "type": "detect"}
+{"ms": 37.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 152.5, "t": 289.0001, "type": "detect"}
+{"ms": 29.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 140.0, "t": 289.5112, "type": "detect"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2064.5, "t": 289.9783, "type": "speech"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 67.2, "t": 290.0346, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 8.4, "t": 290.5442, "type": "detect"}
+{"prio": 2, "text": "BOT SI 3S N340", "lang": "en", "synth_ms": 85.3, "cached": false, "trigger_to_audio_ms": 2822.2, "t": 290.7358, "type": "speech"}
+{"ms": 38.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 191.4, "t": 291.1063, "type": "detect"}
+{"ms": 24.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 95.6, "t": 291.5948, "type": "detect"}
+{"ms": 22.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 132.1, "t": 292.1608, "type": "detect"}
+{"ms": 24.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 44.1, "t": 292.6753, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 816.7, "t": 292.9562, "type": "speech"}
+{"ms": 24.9, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 160.9, "t": 293.1923, "type": "detect"}
+{"ms": 25.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 159.6, "t": 293.7238, "type": "detect"}
+{"ms": 25.0, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 150.4, "t": 294.3138, "type": "detect"}
+{"ms": 25.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 157.1, "t": 294.8527, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1875.4, "t": 295.0436, "type": "speech"}
+{"ms": 22.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 121.6, "t": 295.4196, "type": "detect"}
+{"ms": 22.0, "n": 0, "labels": [], "text": null, "img_age_ms": 82.5, "t": 295.9428, "type": "detect"}
+{"ms": 24.8, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 28.4, "t": 296.4556, "type": "detect"}
+{"ms": 24.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 148.7, "t": 296.9752, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 705.6, "t": 297.1373, "type": "speech"}
+{"ms": 25.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 122.7, "t": 297.4826, "type": "detect"}
+{"ms": 23.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 41.0, "t": 297.999, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 69.2, "t": 298.5965, "type": "detect"}
+{"ms": 22.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 35.4, "t": 299.1248, "type": "detect"}
+{"ms": 25.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 149.3, "t": 299.6413, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 162.0, "t": 300.1859, "type": "detect"}
+{"ms": 25.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 151.7, "t": 300.7755, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.7, "t": 300.7915, "type": "speech"}
+{"ms": 25.1, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 95.7, "t": 301.2874, "type": "detect"}
+{"ms": 25.0, "n": 2, "labels": ["person", "person"], "text": null, "img_age_ms": 134.7, "t": 301.8903, "type": "detect"}
+{"ms": 25.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 70.0, "t": 302.4262, "type": "detect"}
+{"prio": 1, "text": "person, left, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 1626.3, "t": 302.8889, "type": "speech"}
+{"ms": 25.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 64.0, "t": 302.9519, "type": "detect"}
+{"ms": 25.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 179.1, "t": 303.4672, "type": "detect"}
+{"ms": 25.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 10.1, "t": 304.0305, "type": "detect"}
+{"ms": 24.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 115.0, "t": 304.5354, "type": "detect"}
+{"ms": 23.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 46.6, "t": 305.0649, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 30.6, "t": 305.0725, "type": "speech"}
+{"ms": 24.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 185.0, "t": 305.5723, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 122.5, "t": 306.1108, "type": "detect"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 50.7, "t": 306.6344, "type": "detect"}
+{"ms": 259.6, "n": 32, "labels": null, "text": "UNOQ SINGLE-BOARD COMPUTER OUINO", "img_age_ms": 44.5, "t": 307.0372, "type": "ocr"}
+{"prio": 2, "text": "Reading.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 391.9, "t": 307.1704, "type": "speech"}
+{"ms": 103.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 43.9, "t": 307.2762, "type": "detect"}
+{"ms": 41.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 16.8, "t": 307.785, "type": "detect"}
+{"prio": 2, "text": "UNOQ SINGLE-BOARD COMPUTER OUINO", "lang": "en", "synth_ms": 127.9, "cached": false, "trigger_to_audio_ms": 1236.7, "t": 308.0147, "type": "speech"}
+{"ms": 43.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 191.0, "t": 308.2922, "type": "detect"}
+{"ms": 29.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 96.4, "t": 308.7842, "type": "detect"}
+{"ms": 23.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 74.5, "t": 309.3211, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 19.2, "t": 309.8394, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 803.6, "t": 310.1013, "type": "speech"}
+{"ms": 23.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 168.1, "t": 310.3824, "type": "detect"}
+{"ms": 24.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 151.5, "t": 310.8981, "type": "detect"}
+{"ms": 26.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 70.9, "t": 311.4197, "type": "detect"}
+{"ms": 30.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 23.3, "t": 312.9089, "type": "detect"}
+{"ms": 22.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 101.6, "t": 314.5112, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 53.5, "t": 314.5427, "type": "speech"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 87.6, "t": 315.0313, "type": "detect"}
+{"ms": 25.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 76.5, "t": 315.6205, "type": "detect"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 126.7, "t": 316.2028, "type": "detect"}
+{"ms": 24.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 89.2, "t": 316.764, "type": "detect"}
+{"ms": 25.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 26.7, "t": 317.2664, "type": "detect"}
+{"ms": 26.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 178.8, "t": 317.7881, "type": "detect"}
+{"ms": 30.2, "n": 0, "labels": [], "text": null, "img_age_ms": 129.5, "t": 318.3423, "type": "detect"}
+{"ms": 25.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 131.7, "t": 318.8715, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.6, "t": 318.8877, "type": "speech"}
+{"ms": 26.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 59.4, "t": 319.4002, "type": "detect"}
+{"ms": 25.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 18.0, "t": 319.9216, "type": "detect"}
+{"ms": 23.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 8.8, "t": 320.4788, "type": "detect"}
+{"ms": 27.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 117.2, "t": 320.9911, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 111.9, "t": 321.5161, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 57.5, "t": 322.0616, "type": "detect"}
+{"ms": 26.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 108.8, "t": 322.6813, "type": "detect"}
+{"ms": 25.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 55.2, "t": 323.1915, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 40.8, "t": 323.2075, "type": "speech"}
+{"ms": 22.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 5.3, "t": 323.7391, "type": "detect"}
+{"ms": 25.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 43.1, "t": 324.3112, "type": "detect"}
+{"ms": 28.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 172.1, "t": 324.8448, "type": "detect"}
+{"ms": 26.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 133.0, "t": 325.366, "type": "detect"}
+{"ms": 25.4, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 162.9, "t": 325.963, "type": "detect"}
+{"ms": 24.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 97.2, "t": 326.4956, "type": "detect"}
+{"ms": 25.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 120.5, "t": 327.0543, "type": "detect"}
+{"ms": 23.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 62.9, "t": 327.5932, "type": "detect"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 25.9, "t": 327.596, "type": "speech"}
+{"ms": 25.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 59.0, "t": 328.1237, "type": "detect"}
+{"ms": 23.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 31.2, "t": 328.6934, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 136.5, "t": 329.1998, "type": "detect"}
+{"ms": 22.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 149.2, "t": 329.7427, "type": "detect"}
+{"ms": 25.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 58.8, "t": 330.2547, "type": "detect"}
+{"ms": 22.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 28.3, "t": 330.7539, "type": "detect"}
+{"ms": 24.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 171.7, "t": 332.4309, "type": "detect"}
+{"ms": 25.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 168.1, "t": 333.0319, "type": "detect"}
+{"lang": "hi", "t": 335.0118, "type": "mode"}
+{"prio": 1, "text": "हिंदी।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 335.013, "type": "speech"}
+{"ms": 28.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 179.3, "t": 338.371, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 49.0, "t": 338.3919, "type": "speech"}
+{"ms": 21.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 4.6, "t": 338.9216, "type": "detect"}
+{"ms": 23.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 190.2, "t": 339.5135, "type": "detect"}
+{"ms": 23.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 137.5, "t": 340.1878, "type": "detect"}
+{"ms": 27.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 65.0, "t": 340.7195, "type": "detect"}
+{"ms": 25.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 24.7, "t": 341.2407, "type": "detect"}
+{"ms": 22.7, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 20.5, "t": 341.8022, "type": "detect"}
+{"ms": 26.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 156.0, "t": 342.3413, "type": "detect"}
+{"ms": 23.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 137.2, "t": 342.8512, "type": "detect"}
+{"prio": 1, "text": "व्यक्ति, सामने, पास में", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 51.7, "t": 342.8807, "type": "speech"}
+{"ms": 23.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 48.0, "t": 343.3626, "type": "detect"}
+{"ms": 24.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 107.1, "t": 344.0223, "type": "detect"}
+{"ms": 22.8, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 76.4, "t": 344.5905, "type": "detect"}
+{"ms": 25.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 188.9, "t": 345.1049, "type": "detect"}
+{"lang": "en", "t": 346.1035, "type": "mode"}
+{"prio": 1, "text": "English.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 346.1047, "type": "speech"}
+{"lang": "hi", "t": 347.1637, "type": "mode"}
+{"prio": 1, "text": "हिंदी।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 347.1647, "type": "speech"}
+{"lang": "en", "t": 348.0495, "type": "mode"}
+{"prio": 1, "text": "English.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 348.0505, "type": "speech"}
+{"lang": "hi", "t": 348.5696, "type": "mode"}
+{"prio": 1, "text": "हिंदी।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 251.2, "t": 348.8215, "type": "speech"}
+{"lang": "en", "t": 349.4216, "type": "mode"}
+{"prio": 1, "text": "English.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 88.9, "t": 349.5111, "type": "speech"}
+{"ms": 23.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 166.4, "t": 349.6088, "type": "detect"}
+{"ms": 22.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 78.5, "t": 350.1195, "type": "detect"}
+{"lang": "hi", "t": 350.2152, "type": "mode"}
+{"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 694.1, "t": 350.2804, "type": "speech"}
+{"ms": 22.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 119.5, "t": 350.6934, "type": "detect"}
+{"ms": 24.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 23.7, "t": 351.1989, "type": "detect"}
+{"ms": 24.6, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 26.3, "t": 351.9338, "type": "detect"}
+{"prio": 1, "text": "हिंदी।", "age_s": 2.15, "t": 352.3647, "type": "speech_dropped"}
+{"ms": 22.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 148.6, "t": 352.4538, "type": "detect"}
+{"ms": 22.5, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 184.2, "t": 353.0899, "type": "detect"}
+{"ms": 26.1, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 165.0, "t": 353.6061, "type": "detect"}
+{"ms": 22.7, "n": 0, "labels": [], "text": null, "img_age_ms": 170.9, "t": 354.2089, "type": "detect"}
+{"ms": 22.9, "n": 0, "labels": [], "text": null, "img_age_ms": 210.6, "t": 354.7286, "type": "detect"}
+{"ms": 24.8, "n": 0, "labels": [], "text": null, "img_age_ms": 112.3, "t": 355.2322, "type": "detect"}
+{"ok": false, "t": 357.4564, "type": "link"}
+{"prio": 0, "text": "सुरक्षा यूनिट जवाब नहीं दे रही। छड़ी का उपयोग करें।", "lang": "hi", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 357.4574, "type": "speech"}
+{"frames_good": 7106, "frames_bad": 0, "t": 939.2609, "type": "stop"}
+{"msg": "stopped: 7106 good frames, 0 bad", "t": 939.261, "type": "info"}

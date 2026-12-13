@@ -1,0 +1,79 @@
+{
+ "_how": "Fill in after each test; leave null if not done. Then: python design/pi/tools/collect_results.py && node ppt/build_stage3_deck.js",
+ "safety_island_board": "UNO Q",
+ "ultrasonic_fitted": 1,
+ "lidar_fitted": null,
+ "imu_fitted": null,
+ "power": {
+  "meter": null,
+  "pi_idle_w": null,
+  "pi_walking_w": null,
+  "pynq_w": null,
+  "bank_wh": null
+ },
+ "dropoff": {
+  "trials": null,
+  "alert_distance_m": [],
+  "missed": null
+ },
+ "corridor_trial": {
+  "participants": null,
+  "runs_each": null,
+  "obstacles": null,
+  "cane_only_collisions": [],
+  "cane_visionaid_collisions": [],
+  "notes": null
+ },
+ "fault_isolation": {
+  "pi_power_pulled_alerts_continued": null,
+  "chirp_heard": null
+ },
+ "prototype_cost_inr": null,
+ "mass_g": null,
+ "test_location": "Multimedia Lab, Department of Electronics Engineering, SVNIT Surat",
+ "brackets_printed": null,
+ "video_url": "https://drive.google.com/file/d/1eSTkAKo8nYrSons50LJUiVMm9yJWaDfX/view?usp=sharing",
+ "bench_video_url": null,
+ "milestones": {
+  "wiring_done": "13/12/2026",
+  "bench_tests_done": "14/12/2026",
+  "pi5_live_done": "13/12/2026"
+ },
+ "unit_cost_100_inr": null,
+ "ip_plan": null,
+ "post_award_intent": null,
+ "link_test": {
+  "frames": 836,
+  "bad": 0,
+  "seconds": 40,
+  "log": "unoq_live/20261213_200738/frames.csv"
+ },
+ "left_sensor": "IR",
+ "motors_fitted": false,
+ "addons": {
+  "imu": "MPU6050 (fall detection + SOS)",
+  "oled": "SSD1306 0.96\"",
+  "oximeter": "MAX30100 wired, no readings (not demonstrated)"
+ },
+ "video_times": {
+  "intro": "0:00 - 0:39",
+  "ai": "0:39 - 1:01",
+  "fall": "1:01 - 1:24",
+  "safety": "1:24 - 2:21"
+ },
+ "right_sensor": "IR",
+ "ir_modules": 2,
+ "sos_test": {
+  "trials": 1,
+  "sos_raised": 1,
+  "fall_to_sos_s": 20.0,
+  "cancelled_by_button": true,
+  "log": "unoq_live/20261214_022412/events.jsonl + board_monitor_finaltest log (sos 0->1->2 at +20 s)"
+ },
+ "mass_estimate": {
+  "board_side_g": 300,
+  "laptop_g": 2500,
+  "charger_g": 700,
+  "how": "team estimate (guess) on 14 Dec, not weighed on a scale"
+ }
+}

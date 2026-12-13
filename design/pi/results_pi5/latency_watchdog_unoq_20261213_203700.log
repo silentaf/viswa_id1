@@ -1,0 +1,100 @@
+t=7s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=8s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=9s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=10s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=11s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+WD AI-OK, heartbeat back 0 ms after the last heartbeat edge, at t_ms=12055
+t=12s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=13s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=14s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=15s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=16s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=17s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=18s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=19s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+WD AI-OFFLINE declared 750 ms after the last heartbeat edge, at t_ms=20727
+t=20s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=21s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=22s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=19  CHECK-DEVICE  AI-offline
+t=23s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=24s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+WD AI-OK, heartbeat back 0 ms after the last heartbeat edge, at t_ms=25909
+t=25s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=26s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=27s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=28s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=29s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=30s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=31s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=32s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=33s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+WD AI-OFFLINE declared 751 ms after the last heartbeat edge, at t_ms=34620
+t=34s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=35s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=36s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=37s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=38s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+WD AI-OK, heartbeat back 0 ms after the last heartbeat edge, at t_ms=39859
+t=39s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=40s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=41s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=42s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=43s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=44s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=19  CHECK-DEVICE  AI-ok
+t=45s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=46s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=47s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+WD AI-OFFLINE declared 750 ms after the last heartbeat edge, at t_ms=48489
+t=48s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=49s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=50s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=51s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=52s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+WD AI-OK, heartbeat back 0 ms after the last heartbeat edge, at t_ms=53567
+t=53s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=54s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=55s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=56s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=57s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=58s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=59s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=60s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=61s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+WD AI-OFFLINE declared 750 ms after the last heartbeat edge, at t_ms=62222
+t=62s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=63s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=64s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=65s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=66s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+WD AI-OK, heartbeat back 0 ms after the last heartbeat edge, at t_ms=67371
+t=67s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=19  CHECK-DEVICE  AI-ok
+t=68s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=69s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=70s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=71s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=72s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=73s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=74s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+t=75s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-ok
+WD AI-OFFLINE declared 750 ms after the last heartbeat edge, at t_ms=76028
+t=76s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=77s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=78s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=79s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=80s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=81s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=82s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=83s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=84s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=85s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=86s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=87s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=19  CHECK-DEVICE  AI-offline
+t=88s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=89s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=90s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=91s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=92s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=93s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=94s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=95s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline
+t=96s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=20  CHECK-DEVICE  AI-offline

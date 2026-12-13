@@ -1,0 +1,13 @@
+{"msg": "VisionAid live - logging to /home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/design/pi/results_pi5/unoq_live/20261213_201915", "t": 0.0, "type": "info"}
+{"serial": "tcp:192.168.0.59", "camera": "usb0", "no_imu": true, "sensors": 1, "ir_left": true, "imu_axis": "x", "lang": "en", "pothole": false, "pothole_period": 1.0, "no_audio": false, "no_gpio": false, "height": 1.3, "logs": "results_pi5/unoq_live", "duration": 0, "show": true, "record": "../../video/clips/dashboard_201914.mp4", "models": "/home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/tools/models", "t": 0.0001, "type": "config"}
+{"msg": "link       UNO Q relay 192.168.0.59:5555 (heartbeat over the same link)", "t": 0.2006, "type": "info"}
+{"msg": "camera     OK", "t": 0.28, "type": "info"}
+{"msg": "audio      pw-play", "t": 0.2802, "type": "info"}
+{"synthesised": 0, "s": 0.0, "t": 1.8645, "type": "speech_warmup"}
+{"prio": 1, "text": "VisionAid ready.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 2.9, "t": 2.3297, "type": "speech"}
+{"count": 1, "t": 62.6117, "type": "fall"}
+{"prio": 0, "text": "Fall detected. Are you okay?", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 62.6129, "type": "speech"}
+{"count": 2, "t": 71.4919, "type": "fall"}
+{"prio": 0, "text": "Fall detected. Are you okay?", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.2, "t": 71.493, "type": "speech"}
+{"frames_good": 1477, "frames_bad": 0, "t": 74.3677, "type": "stop"}
+{"msg": "stopped: 1477 good frames, 0 bad", "t": 74.3678, "type": "info"}

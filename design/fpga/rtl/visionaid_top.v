@@ -12,7 +12,9 @@
 module visionaid_top #(
     parameter CLK_HZ  = 27_000_000,
     parameter BAUD    = 115_200,
-    parameter SLOT_US = 33000
+    parameter SLOT_US = 33000,
+    parameter [2:0] US_EN    = 3'b111,  // ultrasonic channels fitted (L, R, H); unfitted ones never raise a fault
+    parameter       LIDAR_EN = 1'b1     // 0 = no floor LiDAR fitted: no 'lidar stale' fault (drop-off then never fires)
 ) (
     input  wire       clk,            // pin 52, 27 MHz
     input  wire       rst_n,          // pin 4, on-board button S1
@@ -107,7 +109,9 @@ module visionaid_top #(
     // ---------------- watchdog, faults, buzzer
     wire ai_offline;
     va_watchdog #(.TIMEOUT_MS(750)) wd (.clk(clk), .rst(rst), .tick_ms(tick_ms), .hb(hb_s), .ai_offline(ai_offline));
-    wire any_fault = |us_fault | lidar_stale;
+    wire [2:0] us_fault_m    = us_fault & US_EN;
+    wire       lidar_stale_m = lidar_stale & LIDAR_EN;
+    wire any_fault = |us_fault_m | lidar_stale_m;
     assign fpga_fault_n = ~any_fault;
 
     // buzzer: drop-off = 4 Hz beeping; fault = 3 beeps every 5 s; AI offline = 2 chirps on entry
@@ -132,7 +136,7 @@ module visionaid_top #(
     // ---------------- Pi link
     va_pilink #(.CLKS_PER_BIT(CPB)) pl (.clk(clk), .rst(rst), .tick_ms(tick_ms), .rx(pi_txd_s), .tx(pi_rxd),
         .dist0(d0), .dist1(d1), .dist2(d2), .lidar_cm(lidar_cm),
-        .flags_in({3'b000, drop, lidar_stale, us_fault}), .ev_read(ev_r), .ev_mode(ev_m),
+        .flags_in({3'b000, drop, lidar_stale_m, us_fault_m}), .ev_read(ev_r), .ev_mode(ev_m),
         .th_urgent(th_u), .th_warn(th_w), .th_info(th_i), .baseline_cm(base_cm), .quiet(quiet_pi));
 
     // ---------------- on-board LEDs (active low)

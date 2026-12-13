@@ -1,0 +1,24 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Sun Dec  6 23:10:17 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_pynqz2/xsim_script.tcl
+# xsim {tb_pynqz2} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+[6080000 ns] MMCM locked
+clk27 period = 37.037 ns (27 MHz = 37.037 ns)
+echo L fall -> motor L on: 117.0 ns (target <= 1 ms; simulated Stage 2 RTL: 136 ns)
+[20956211000 ns] status frame: left=800 mm right=65535 head=65535 flags=00001000 checksum  OK
+LED: motorL=1 motorR=0 drop=0 fault=1  AI-offline(red)=1  fault_n=0
+ALL BOARD-LEVEL CHECKS PASSED (0 failures)
+$finish called at time : 20956210666 ps : File "/home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/design/fpga/pynq_z2/tb_pynqz2.v" Line 71
+run: Time (s): cpu = 00:00:00.02 ; elapsed = 00:01:10 . Memory (MB): peak = 1431.988 ; gain = 0.000 ; free physical = 2167 ; free virtual = 15337
+exit
+INFO: xsimkernel Simulation Memory Usage: 148748 KB (Peak: 210184 KB), Simulation CPU Usage: 70680 ms
+INFO: [Common 17-206] Exiting xsim at Sun Dec  6 23:11:33 2026...

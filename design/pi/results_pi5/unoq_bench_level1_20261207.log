@@ -1,0 +1,24 @@
+# UNO Q backup safety island, BENCH=1, real board (STM32U585), nothing connected to the header.
+# 7 Dec 2026 (02:19 IST), 192.168.0.53 (MAC 14:b5:cd:10:68:c1). Captured with `arduino-app-cli monitor`, 20 s.
+# Expected: all three channels FAULT (no echo), CHECK-DEVICE, AI-offline (no Pi heartbeat), ~50 status frames/s.
+# Result: as expected. frames/s 49-50: the 20 ms send interval is checked against millis() in the loop, so a frame
+# is sometimes 21 ms late (seen as 49 in a 1 s window). Not tested here: distance accuracy (needs the A2-D3 wire), latency.
+t=6s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=7s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=8s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=9s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=10s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=11s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=12s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=13s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=14s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=15s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=16s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=17s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=18s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=19s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=20s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=21s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=22s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline
+t=23s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=49  CHECK-DEVICE  AI-offline
+t=24s  L=FAULT (zone 0)  R=FAULT  H=FAULT  frames/s=50  CHECK-DEVICE  AI-offline

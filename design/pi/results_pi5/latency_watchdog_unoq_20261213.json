@@ -1,0 +1,14 @@
+{
+ "ms": [
+  750,
+  751,
+  750,
+  750,
+  750
+ ],
+ "n": 5,
+ "board": "Arduino UNO Q (STM32U585)",
+ "when": "2026-12-13",
+ "method": "AI app on the laptop started/stopped 5 times; the MCU firmware (BENCH=1) timestamps with millis() the last heartbeat edge and the moment it declares AI offline. Heartbeat period 100 ms, so from the AI stopping it is at most ~100 ms more.",
+ "source_log": "latency_watchdog_unoq_20261213_203700.log"
+}

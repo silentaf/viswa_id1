@@ -1,0 +1,7 @@
+{"msg": "VisionAid live - logging to /home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/design/pi/results_pi5/unoq_live/20261214_003610", "t": 0.0, "type": "info"}
+{"serial": "tcp:192.168.0.59", "camera": "usb2", "no_imu": true, "sensors": 3, "sim_addons": true, "ir_right": true, "ir_left": true, "imu_axis": "x", "lang": "en", "pothole": false, "pothole_period": 1.0, "no_audio": false, "no_gpio": false, "height": 1.3, "logs": "results_pi5/unoq_live", "duration": 0, "show": true, "record": "../../video/clips/dashboard_003610.mp4", "models": "/home/aman/Desktop/viswakarma/visiion aid_viawakarma_final/submission/tools/models", "speech_read_priority": true, "t": 0.0001, "type": "config"}
+{"msg": "link       UNO Q relay 192.168.0.59:5555 (heartbeat over the same link)", "t": 0.0072, "type": "info"}
+{"msg": "camera     NOT AVAILABLE (camera 2 not found)", "t": 0.0335, "type": "info"}
+{"msg": "audio      pw-play", "t": 0.0337, "type": "info"}
+{"prio": 1, "text": "VisionAid ready.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.5, "t": 1.7301, "type": "speech"}
+{"synthesised": 0, "s": 0.0, "t": 1.7303, "type": "speech_warmup"}

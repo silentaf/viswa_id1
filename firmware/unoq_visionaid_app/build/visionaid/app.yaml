@@ -1,0 +1,7 @@
+name: VisionAid
+description: "VisionAid safety island (MCU) + relay of its status to the AI computer over Wi-Fi (TCP 5555)."
+icon: 🦯
+ports:
+  - 5555
+  - 5556
+bricks: []

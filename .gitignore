@@ -26,3 +26,25 @@ design/fpga/vivado/clockInfo.txt
 __pycache__/
 # generic COCO-pretrained starting checkpoint, auto-downloaded by Ultralytics - not our work, redownloadable
 design/pi/training/yolo11n.pt
+# Stage 3: Vivado / xsim scratch, live-mode logs on the laptop, speech cache, models (copied to the Pi separately)
+design/fpga/pynq_z2/.Xil/
+design/fpga/pynq_z2/xsim_work/
+design/fpga/pynq_z2/clockInfo.txt
+design/fpga/pynq_z2/*.jou
+design/pi/models/
+design/pi/speech_cache/
+tools/speech_cache/
+!design/pi/tools/
+firmware/unoq_bench_app/build/
+# Stage 3: videos are shared on Drive (too big for GitHub), raw phone clips, signatures
+*.mp4
+WhatsApp*
+sign.png
+ppt/photos_stage3/signature.png
+/setup.jpeg
+/oled.jpeg
+/teamworking.jpeg
+video/build/
+# decks embed the team signature - built from ppt/build_stage3_template_deck.js
+ppt/VisionAid_Stage3_*.pptx
+.~lock.*#

@@ -5,12 +5,21 @@ import wave
 
 class Reader:
     def __init__(self):
-        from rapidocr_onnxruntime import RapidOCR
+        try:                                            # rapidocr-onnxruntime 1.4.x (Python <= 3.12)
+            from rapidocr_onnxruntime import RapidOCR
+            self.v2 = False
+        except ImportError:                             # 'rapidocr' 2.x / 3.x (Python 3.13, Pi OS Trixie)
+            from rapidocr import RapidOCR
+            self.v2 = True
         self.engine = RapidOCR()
 
     def read(self, bgr, min_score=0.5):
         t0 = time.perf_counter()
-        result, _ = self.engine(bgr)
+        if self.v2:
+            r = self.engine(bgr)
+            result = list(zip(r.boxes, r.txts, r.scores)) if getattr(r, 'boxes', None) is not None else []
+        else:
+            result, _ = self.engine(bgr)
         dt = (time.perf_counter() - t0) * 1e3
         boxes = []
         for box, text, score in (result or []):

@@ -1,0 +1,5 @@
+part xc7z020clg400-1 (PYNQ-Z2)
+US_EN=3'b111 LIDAR_EN=1
+worst setup slack (ns): 29.527
+built: 2026-12-06 22:59:19
+vivado: 2026.1
