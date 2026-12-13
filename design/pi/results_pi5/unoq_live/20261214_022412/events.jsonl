@@ -142,3 +142,11 @@
 {"ms": 60.0, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 12.0, "t": 1017.0124, "type": "detect"}
 {"prio": 1, "text": "person, ahead, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 80.4, "t": 1017.0335, "type": "speech"}
 {"ms": 59.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 18.9, "t": 1017.6382, "type": "detect"}
+{"ms": 59.2, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 418.2, "t": 1513.7198, "type": "detect"}
+{"ms": 77.3, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 591.9, "t": 1514.5158, "type": "detect"}
+{"prio": 1, "text": "person, right, close", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 98.9, "t": 1514.5379, "type": "speech"}
+{"ms": 58.9, "n": 1, "labels": ["person"], "text": null, "img_age_ms": 186.7, "t": 1515.2926, "type": "detect"}
+{"ok": false, "t": 1633.5977, "type": "link"}
+{"prio": 0, "text": "Safety unit not responding. Use your cane.", "lang": "en", "synth_ms": 0.0, "cached": true, "trigger_to_audio_ms": 0.4, "t": 1633.5988, "type": "speech"}
+{"frames_good": 32497, "frames_bad": 0, "t": 2922.6457, "type": "stop"}
+{"msg": "stopped: 32497 good frames, 0 bad", "t": 2922.6458, "type": "info"}

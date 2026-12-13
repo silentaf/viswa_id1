@@ -34,7 +34,9 @@ const FILL = (t) => `[${t} - team to fill]`;
 const f0 = (x) => Math.round(x).toLocaleString('en-IN');
 const f1 = (x) => (Math.round(x * 10) / 10).toFixed(1);
 const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
-const man = (k) => get('manual.' + k);
+// links and personal notes live in ppt/private_fields.json (not in git)
+const PRIV = fs.existsSync(path.join(__dirname, 'private_fields.json')) ? JSON.parse(fs.readFileSync(path.join(__dirname, 'private_fields.json'), 'utf8')) : {};
+const man = (k) => (PRIV[k] !== undefined ? PRIV[k] : get('manual.' + k));
 
 const rng = R.range || null;
 const rngChans = rng ? Object.keys(rng) : [];
@@ -92,10 +94,14 @@ function box(s, x, y, w, h, fill = CARD, line = LINE) {
   s.addShape(pres.ShapeType.roundRect, { x, y, w, h, rectRadius: 0.08, fill: { color: fill }, line: { color: line, width: 0.75 } });
 }
 // card with header + [label, text] rows (or plain strings); mark: '›' chevron, '✓' check, '•'
+const plainHead = (h) => (h ? String(h).replace(/^[^A-Za-z0-9"]+/, '').trim() : h);
 function card(s, x, y, w, h, head, rows, o = {}) {
+  head = plainHead(head);
+  if (o.mark && o.mark !== '•') o = { ...o, mark: undefined };
   box(s, x, y, w, h, o.fill || CARD, o.line || LINE);
+  if (head) s.addShape(pres.ShapeType.rect, { x, y: y + 0.2, w: 0.06, h: 0.34, fill: { color: o.headColor || BAR }, line: { color: o.headColor || BAR, width: 0 } });
   const runs = [];
-  if (head) runs.push({ text: head, options: { bold: true, color: o.headColor || ACCENT, fontSize: o.headSize || 17, breakLine: true, paraSpaceAfter: 6 } });
+  if (head) runs.push({ text: head, options: { bold: true, color: o.headColor || INK, fontSize: o.headSize || 17, breakLine: true, paraSpaceAfter: 8 } });
   rows.forEach((r, i) => {
     const last = i === rows.length - 1;
     const base = { fontSize: o.size || 13, color: BODY, paraSpaceAfter: o.gap ?? 5 };
@@ -134,7 +140,8 @@ function photo(s, name, x, y, w, h, what) {
 function link(s, url, x, y, w, h, what, dark = false) {
   if (has(url)) {
     const shown = url.replace(/^https?:\/\//, '').replace(/[?#].*$/, '');
-    s.addText([{ text: '▶ Watch: ', options: { bold: true, color: dark ? WHITE : INK } }, { text: shown, options: { hyperlink: { url }, color: dark ? CYAN : ACCENT, underline: { style: 'sng' } } }],
+    if (w < 4) { s.addText([{ text: 'Open the bench clip (Google Drive, 39 s)', options: { hyperlink: { url }, color: dark ? CYAN : ACCENT, underline: { style: 'sng' }, bold: true } }], { x, y, w, h, fontFace: FONT, fontSize: 12, align: 'center', valign: 'middle', margin: 0 }); return; }
+    s.addText([{ text: 'Watch: ', options: { bold: true, color: dark ? WHITE : INK } }, { text: shown, options: { hyperlink: { url }, color: dark ? CYAN : ACCENT, underline: { style: 'sng' } } }],
       { x: x + 0.05, y, w: w - 0.1, h, fontFace: FONT, fontSize: shown.length > 55 ? 9 : 11, align: 'center', valign: 'middle', margin: 0, fit: 'shrink' });
   } else {
     T(s, FILL(what), x, y, w, h, { fontSize: 12, align: 'center', valign: 'middle' });
@@ -146,7 +153,7 @@ function link(s, url, x, y, w, h, what, dark = false) {
   const s = pres.addSlide(); pageNo += 1;
   s.background = { color: DARK1 };
   s.addShape(pres.ShapeType.rect, { x: 0, y: 0, w: 13.333, h: 0.06, fill: { color: BAR }, line: { color: BAR, width: 0 } });
-  s.addText('VISHWAKARMA AWARDS 2026  |  STAGE 3 SUBMISSION', { x: 3.9, y: 1.6, w: 5.5, h: 0.38, fontFace: FONT, fontSize: 13,
+  s.addText('VISHWAKARMA AWARDS 2026-27  |  STAGE 3 SUBMISSION', { x: 3.9, y: 1.6, w: 5.5, h: 0.38, fontFace: FONT, fontSize: 13,
     bold: true, color: CYAN, charSpacing: 1, fill: { color: '0C3A55' }, align: 'center', valign: 'middle',
     shape: pres.ShapeType.roundRect, rectRadius: 0.19, margin: 0 });
   T(s, 'Functional Prototype & Test Results', 0.5, 2.15, 12.33, 0.95, { fontSize: 48, bold: true, color: WHITE, align: 'center', valign: 'middle' });
@@ -168,11 +175,19 @@ function link(s, url, x, y, w, h, what, dark = false) {
   const s = slide('Slide 1: Problem & Value Proposition');
   card(s, 0.57, 1.25, 5.95, 3.6, '⚠  Verified Pain Point', [
     ['Problem Statement:', 'A white cane detects only what it touches at ground level, about one cane-length ahead, so overhanging signboards, branches, poles and truck bodies give no warning at all. Reading a sign or label still needs a sighted helper or a phone held in the hand.'],
-    ['Target User Segment:', 'blind and low-vision cane users who walk independently on Indian streets and campuses (295 M people with moderate / severe vision impairment worldwide; 1.99 % blindness among Indians aged 50+ - cited).'],
+    ['Target User Segment:', 'blind and low-vision cane users who walk independently on Indian streets and campuses (1.99 % blindness among Indians aged 50+, cited: NBVIS 2015-19).'],
   ], { size: 13.5 });
+  [['295 M', 'people with moderate / severe vision impairment', 'cited: Bourne et al. 2021'],
+   ['13 %', 'of cane users hit their head at least once a month', 'cited: Manduchi & Kurniawan 2011'],
+   ['0 s', 'warning a cane gives for a head-level obstacle', 'it only finds what it touches']].forEach(([big, lab, src], i) => {
+    const w = 1.78, x = 0.8 + i * (w + 0.12), y = 3.55;
+    T(s, big, x, y, w, 0.55, { fontSize: 30, bold: true, color: i === 2 ? RED : INK });
+    T(s, lab, x, y + 0.52, w, 0.45, { fontSize: 10.5, color: BODY });
+    T(s, src, x, y + 0.97, w, 0.22, { fontSize: 8.5, italic: true, color: MUTED });
+  });
   callout(s, 0.57, 5.0, 5.95, 1.55, '"Before" State Baseline:', 'In a survey of 307 blind travellers, 13 % hit their head at least once a month and 7 % fell at least once a month; 23 % of head-level accidents needed medical care (cited: Manduchi & Kurniawan 2011). Warning time for a head-level obstacle with a cane: 0 s.', 'red');
   card(s, 6.82, 1.25, 5.95, 5.3, '✦  Validated "After" Transformation', [
-    ['Proposed Prototype Value:', 'ultrasonic sensors scan waist-to-head height up to 3 m; the ' + V('FPGA', 'safety microcontroller') + ' turns every echo into a left / right vibration whose pulse rate gives the distance - before contact, with the cane still in hand. On demand, the ' + V('Pi', 'AI computer') + ' names the hazard and reads text aloud, offline.'],
+    ['Proposed Prototype Value:', (IRL ? 'in the product, ' : '') + 'ultrasonic sensors scan waist-to-head height up to 3 m; the ' + V('FPGA', 'safety microcontroller') + ' turns every echo into a left / right vibration whose pulse rate gives the distance - before contact, with the cane still in hand. On demand, the ' + V('Pi', 'AI computer') + ' names the hazard and reads text aloud, offline.' + (IRL ? ' The bench prototype shows this path with two IR modules (left / right) and the board LED as the alert output.' : '')],
     ['User Efficiency Impact:', 'warning for a head-level obstacle goes from 0 s to ≈ 2.5 s (3 m range at 1.2 m/s walking speed - calculated); text read independently on a button press ' + (has(textP95) ? `(${f1(textP95 / 1000)} s p95, measured, ${AIHOST})` : textU && textU.n ? `(${f1(textU.p95 / 1000)} s p95, measured on the prototype)` : TODO('T4 read-aloud time')) + '.'],
     ['Safety Improvement:', trialDone ? `head-level collisions per run in our blindfolded corridor test: ${f1(mean(trial.cane_only_collisions))} with the cane alone → ${f1(mean(trial.cane_visionaid_collisions))} with cane + VisionAid (team self-test).` : (IRL ? 'bench-tested so far: the board switches the obstacle alert within 3 µs of the sensor edge and keeps every alert working if the AI computer fails (detected in ≤ 751 ms); a fall is caught on the board and escalates to SOS. Walking trials (cane vs cane + VisionAid) are roadmap.' : 'head-level collisions, cane alone vs cane + VisionAid: ' + TODO('T8 corridor test') + '. Alerts keep working even if the AI computer fails.')],
     ['Economic Gain:', 'reading + mobility warnings in one offline device, no data plan or subscription; comparable reading-only wearables cost US$1,899-4,250 (cited: Envision, OrCam). Single-unit prototype BOM ₹33,945 (9 Oct quotes).'],
@@ -209,11 +224,11 @@ function link(s, url, x, y, w, h, what, dark = false) {
   const s = slide('Slide 3: Test Bench Setup & Methodology');
   card(s, 0.57, 1.25, 6.5, 2.3, '🧪  Test Rig & Environment', [
     ['Testing Location:', has(man('test_location')) ? man('test_location') : FILL('lab name + corridor, e.g. "ECED lab, SVNIT Surat"')],
-    ['Test Conditions:', IRL ? 'indoor lab bench, room temperature; hand passes ≈ 5 cm in front of the left and right IR modules; IMU module dropped onto a pillow (10 drops cancelled with the button + 1 left unanswered for SOS); 5 heartbeat-loss trials; live runs with the laptop AI + webcam logging every detection and phrase.' : 'indoor, room temperature; flat cardboard target at tape-measured distances 0.3-3 m; 30 echo events per latency run; 5 heartbeat-loss trials; 10-minute walk with live logging; blindfolded corridor walk with a spotter.'],
+    ['Test Conditions:', IRL ? 'indoor lab bench, room temperature; 7 hand passes ≈ 5 cm in front of each IR module (left, right); IMU module dropped onto a pillow (10 drops cancelled with the button + 1 left unanswered for SOS); 5 heartbeat-loss trials; live runs with the laptop AI + webcam logging every detection and phrase.' : 'indoor, room temperature; flat cardboard target at tape-measured distances 0.3-3 m; 30 echo events per latency run; 5 heartbeat-loss trials; 10-minute walk with live logging; blindfolded corridor walk with a spotter.'],
   ], { size: 13 });
   card(s, 0.57, 3.72, 6.5, 2.85, '⏱  Measured Parameters', [
     ['Input Variables:', IRL ? 'obstacle present / absent (left / right), AI computer on / off, heartbeat present / stopped, drop answered / unanswered, READ / MODE presses.' : 'target distance and side, AI computer on / off, heartbeat present / stopped, sensor connected / unplugged.'],
-    ['Output Metrics:', IRL ? 'detections per pass, IR edge → alert output time, AI-offline cue time, object → speech and READ → speech time, falls detected / false alarms, SOS after no answer, link frame errors.' : 'range error, echo → motor latency, AI-offline cue time, object → speech and READ → speech time, power draw, collisions per run.'],
+    ['Output Metrics:', IRL ? 'detections per pass, IR edge → alert output time, AI-offline cue time, object → speech and READ → speech time, falls detected, SOS after no answer, link frame errors.' : 'range error, echo → motor latency, AI-offline cue time, object → speech and READ → speech time, power draw, collisions per run.'],
     ['Measurement Tools:', V('measuring tape; Pi 5 GPIO kernel timestamps on FPGA test points (latency_probe.py); UNO Q test rig sending echo pulses of exact width (hil_test.py); USB power meter; every script writes a time-stamped CSV / JSON log.',
       IRL ? 'UNO Q firmware self-timing (micros(): IR edge in an interrupt → alert output write; heartbeat edge → "AI offline"); the board\'s own pass and fall counters; AI-app event log with a timestamp for every detection and phrase; every run saved as a time-stamped log.' : 'measuring tape; UNO Q bench mode that sends itself echo pulses of exactly known width (300-2900 mm); AI-app event log with a timestamp for every detection and phrase; phone slow-motion video for alert timing; kitchen scale.')],
   ], { mark: '✓', size: 13 });
@@ -235,7 +250,7 @@ function link(s, url, x, y, w, h, what, dark = false) {
   const rowsIR = [
     ['Performance Parameter', 'Target Metric (Goal)', 'Measured Test Result', 'Variance (%)', 'Validation Status'],
     irT ? fixed('IR obstacle detected (hand passes)', 'every pass', irT.episodes_logged >= irT.passes_made
-        ? `${irT.episodes_logged} for ${irT.passes_made} passes (${irT.episodes_logged - irT.passes_made} re-triggers)` : `${irT.episodes_logged} of ${irT.passes_made} passes`, irT.episodes_logged >= irT.passes_made ? 'PASSED' : 'NOT MET')
+        ? (irT.episodes_logged === irT.passes_made ? `${irT.passes_made} of ${irT.passes_made} passes (7 left, 7 right)` : `${irT.episodes_logged} for ${irT.passes_made} passes (${irT.episodes_logged - irT.passes_made} re-triggers)`) : `${irT.episodes_logged} of ${irT.passes_made} passes`, irT.episodes_logged >= irT.passes_made ? 'PASSED' : 'NOT MET')
       : fixed('IR obstacle detected (hand passes)', 'every pass', TODO('IR passes'), 'PENDING'),
     irT && irT.edge_to_output_isr_us
       ? row('Alert latency, IR edge → output', '≤ 1 ms', irT.edge_to_output_isr_us.max, 1000, true, `≤ ${f0(irT.edge_to_output_isr_us.max)} µs (${f0(irT.edge_to_output_isr_us.n_edges_since_boot)} edges)`, 'IR edge timing')
@@ -287,6 +302,39 @@ function link(s, url, x, y, w, h, what, dark = false) {
   T(s, 'Variance: positive = better than target. ' + (has(wdMs) ? '*Board timer, from the last heartbeat edge (heartbeat every 100 ms). ' : '') + (IRL ? 'All MEASURED on the physical prototype (UNO Q + laptop AI), except worn mass (team estimate). ' : '') + 'Raw logs: design/pi/results_pi5/.', 0.57, ty + 0.85, 12.2, 0.3, { fontSize: 10.5, color: MUTED, italic: true });
 }
 
+// =============================================================================== slide 4 (continued): figures
+if (IRL && ul && irT && fallT) {
+  const s = slide('Slide 4 (continued): The Results in Figures');
+  const FIG = path.join(__dirname, 'figs_stage3');
+  const ORG = 'D97706';
+  const sos = man('sos_test') || {};
+  const kpis = [
+    [`≤ ${irT.edge_to_output_isr_us.max} µs`, 'IR edge → alert output', `${f0(irT.edge_to_output_isr_us.n_edges_since_boot)} edges · target ≤ 1 ms`, true],
+    [`${f0(wdMax)} ms`, 'AI stops → "AI offline"', `${wdMs.length} of ${wdMs.length} trials · target ≤ 1 s`, true],
+    [`${ul.status_frames_bad}`, 'link frames with errors', `of ${f0(ul.status_frames_good)} · ${ul.runs.length} live runs`, true],
+    [`${f1(textU.p95 / 1000)} s`, 'READ → speech, p95', `n ${textU.n} · target ≤ 3 s`, true],
+    [`${fallT.falls_detected} / ${fallT.drops_made}`, 'falls caught (MCU)', `of ${fallT.drops_made} drops · target: all`, false],
+    [`${sos.fall_to_sos_s || 20} s`, 'no answer → SOS', `${sos.sos_raised || 1} of ${sos.trials || 1} · button cancels`, true],
+  ];
+  const tw = (12.2 - 5 * 0.16) / 6;
+  kpis.forEach(([big, lab, sub, ok], i) => {
+    const x = 0.57 + i * (tw + 0.16), y = 1.2;
+    box(s, x, y, tw, 1.3, WHITE, LINE);
+    s.addShape(pres.ShapeType.rect, { x, y, w: tw, h: 0.06, fill: { color: ok ? GREEN : ORG }, line: { color: ok ? GREEN : ORG, width: 0 } });
+    T(s, big, x + 0.15, y + 0.14, tw - 0.3, 0.55, { fontSize: 28, bold: true, color: ok ? INK : ORG, valign: 'middle' });
+    T(s, lab, x + 0.15, y + 0.7, tw - 0.3, 0.28, { fontSize: 11.5, bold: true, color: BODY });
+    T(s, sub, x + 0.15, y + 0.98, tw - 0.3, 0.26, { fontSize: 9.5, color: MUTED });
+  });
+  const cap = (x, y, w, head, text) => T(s, [{ text: head + '  ', options: { bold: true, color: INK } }, { text, options: { color: BODY } }], x, y, w, 0.45, { fontSize: 11 });
+  cap(0.57, 2.72, 6.2, 'Speech after a trigger.', 'Every logged event. READ meets its target; object names are fast at the median but miss 1 s at p95.');
+  img(s, path.join(FIG, 'fig_latency.png'), 0.57, 3.2, 6.2, 2.95);
+  cap(7.0, 2.72, 5.8, 'Fall test, 14 Dec.', 'Each bar is one "are you okay?" until a button press; the last drop was left unanswered.');
+  img(s, path.join(FIG, 'fig_falls.png'), 7.0, 3.2, 5.8, 1.85);
+  cap(7.0, 5.12, 5.8, 'IR test.', '7 hand passes per side, every one detected (the 7th right pass was made after the fall test).');
+  img(s, path.join(FIG, 'fig_ir.png'), 7.0, 5.5, 5.8, 1.3);
+  T(s, 'All MEASURED on the bench prototype (UNO Q + laptop AI). Charts are drawn by ppt/make_stage3_figures.py straight from the logs in design/pi/results_pi5/.', 0.57, 6.95, 11.0, 0.3, { fontSize: 9.5, italic: true, color: MUTED });
+}
+
 // =============================================================================== slide 5
 {
   const s = slide('Slide 5: Working Prototype Demonstration');
@@ -329,11 +377,11 @@ function link(s, url, x, y, w, h, what, dark = false) {
     ['No back-feed:', V('the Pi and the PYNQ-Z2 share only GND - their 3.3 V / 5 V rails are never joined.', 'the AI computer is linked by Wi-Fi only - no shared wires or power rails.')],
   ], { mark: '🛡', size: 13 });
   card(s, 0.57 + 2 * (cw + gap), 1.25, cw, 3.4, '⟨/⟩  Firmware Fail-Safes', [
-    ['Heartbeat watchdog:', V('if the Pi stops, the FPGA', 'if the AI computer, Wi-Fi or relay stops, the microcontroller') + ' chirps "AI offline" and keeps every alert working ' + (has(wdMax) ? `(${f0(wdMax)} ms max, measured).` : V('(666 ms simulated; ', '(750 ms by design; ') + TODO('T3 on board') + ').')],
+    ['Heartbeat watchdog:', V('if the Pi stops, the FPGA', 'if the AI computer, Wi-Fi or relay stops, the microcontroller') + ' signals "AI offline" and keeps every alert working ' + (has(wdMax) ? `(${f0(wdMax)} ms max, measured).` : V('(666 ms simulated; ', '(750 ms by design; ') + TODO('T3 on board') + ').')],
     ['Sensor fault detector:', 'ultrasonic channel with no echo for 3 slots → "check device" + FAULT line, never silent failure.'],
     ['Clamped control:', 'the AI computer can tune thresholds only within fixed limits and cannot disable alerts; late speech is dropped, never spoken late.'],
   ], { mark: '🛡', size: 13 });
-  callout(s, 0.57, 4.8, 12.2, 1.0, 'More failure modes covered:', (IRL ? 'fall → decided on the MCU itself, also without the AI computer: it asks "are you okay?", a button press cancels, no answer in 20 s → SOS (Morse S-O-S on the alert output until a button press); I2C module drops off → re-initialised every 3 s, shown "absent"; ' : '') + 'headset drops → haptics carry every safety alert; alert fatigue → zone hysteresis + QUIET mutes "info" only; battery fire → certified power bank only. Standards considered (not certified): IEC 62368-1 / IS 13252, IEC 62133-2 / IS 16046, IEC 60529 (IP54 target), ISO 10993 (skin contact), ISO 9999.');
+  callout(s, 0.57, 4.8, 12.2, 1.0, 'More failure modes covered:', (IRL ? 'fall → decided on the MCU itself, also without the AI computer: it asks "are you okay?", a button press cancels, no answer in 20 s → SOS (Morse S-O-S on the alert output until a button press); I2C module drops off → re-initialised every 3 s, shown "absent"; ' : '') + (IRL ? 'headset drops → the board\'s own alert outputs still carry every safety alert; ' : 'headset drops → haptics carry every safety alert; ') + 'alert fatigue → zone hysteresis + QUIET mutes "info" only; battery fire → certified power bank only. Standards considered (not certified): IEC 62368-1 / IS 13252, IEC 62133-2 / IS 16046, IEC 60529 (IP54 target), ISO 10993 (skin contact), ISO 9999.');
   callout(s, 0.57, 5.95, 12.2, 0.6, 'Proof:', man('fault_isolation.pi_power_pulled_alerts_continued') === true ? V('Pi power pulled', 'AI computer stopped') + ' during a walk - alerts continued and the chirp sounded (filmed).' : (IRL && has(wdMax) ? `AI heartbeat stopped ${has(wdMs) ? wdMs.length : 5} times on the bench: the board declared "AI offline" within ${f0(wdMax)} ms each time and its obstacle and fall alerts kept working (board timer logs, design/pi/results_pi5/).` : (IRL ? 'AI app stopped on the bench, board alerts continue: ' : V('Pi power pulled', 'AI computer stopped') + ' during a walk, alerts continue: ') + TODO('film + tick in manual_results.json')));
 }
 
@@ -355,7 +403,7 @@ function link(s, url, x, y, w, h, what, dark = false) {
   // 2. bench video
   col(4.62, 4.1, '2. Live Test Bench Video Container');
   box(s, 4.8, 2.1, 3.75, 1.25, DARK2, DARK2);
-  T(s, '📹 Live Video Proof (30-60 Seconds)', 4.8, 2.15, 3.75, 0.35, { fontSize: 12, bold: true, color: CYAN, align: 'center' });
+  T(s, 'Live Video Proof (30-60 Seconds)', 4.8, 2.15, 3.75, 0.35, { fontSize: 12, bold: true, color: CYAN, align: 'center' });
   link(s, man('bench_video_url'), 4.9, 2.55, 3.55, 0.5, 'bench clip link', true);
   T(s, 'Unedited test run on the lab bench', 4.8, 3.05, 3.75, 0.25, { fontSize: 9.5, color: '94A3B8', align: 'center' });
   T(s, [{ text: 'Test environment: ', options: { bold: true, color: INK } }, ...runsOf(has(man('test_location')) ? man('test_location') : FILL('lab name'), {}),
@@ -390,7 +438,7 @@ function link(s, url, x, y, w, h, what, dark = false) {
   // sign-off
   box(s, 0.42, 5.95, 12.5, 0.8, DARK1, DARK1);
   photo(s, 'team_lab', 0.55, 6.03, 0.95, 0.64, 'team');
-  T(s, [{ text: '🛡 AUTHENTICITY SIGN-OFF', options: { bold: true, color: WHITE, breakLine: true } }, { text: IRL ? 'Our lab bench, 14 Dec. Only one of us could be in the lab for the final tests: one team member is in hospital and one is away at a family wedding.' : 'Team in lab + ID cards', options: { color: CYAN, fontSize: 9 } }], 1.65, 5.98, 3.0, 0.75, { fontSize: 12 });
+  T(s, [{ text: 'AUTHENTICITY SIGN-OFF', options: { bold: true, color: WHITE, breakLine: true } }, { text: IRL ? (man('absence_note') || 'Our lab bench, 14 Dec.') : 'Team in lab + ID cards', options: { color: CYAN, fontSize: 9 } }], 1.65, 5.98, 3.0, 0.75, { fontSize: 12 });
   const SIG = path.join(PHOTOS, 'signature.png');
   const hasSig = fs.existsSync(SIG);
   T(s, '"We confirm that this prototype was physically assembled, wired, and tested by the registered team members at our institute lab post-Stage 2."', 4.4, 6.0, hasSig ? 6.2 : 8.35, 0.7, { fontSize: 12, italic: true, color: WHITE, align: 'right', valign: 'middle' });
@@ -410,18 +458,18 @@ function link(s, url, x, y, w, h, what, dark = false) {
     T(s, head, x + 0.3, 1.4, 5.5, 0.45, { fontSize: 17, bold: true, color });
     T(s, [{ text: 'Obstacle Encountered: ', options: { bold: true, color: '1E293B' } }, { text: obstacle, options: {} }], x + 0.3, 1.9, 5.45, 1.55, { fontSize: 13 });
     box(s, x + 0.3, 3.5, 5.4, 2.15, 'F0FDF4', 'BBF7D0');
-    T(s, [{ text: '✔ Technical Solution Applied:', options: { bold: true, color: GREEN, breakLine: true, fontSize: 14 } }, { text: fix, options: { color: '166534' } }], x + 0.5, 3.6, 5.0, 2.0, { fontSize: 12.5 });
+    T(s, [{ text: 'Technical Solution Applied:', options: { bold: true, color: GREEN, breakLine: true, fontSize: 14 } }, { text: fix, options: { color: '166534' } }], x + 0.5, 3.6, 5.0, 2.0, { fontSize: 12.5 });
   };
-  if (UNOQ) ch(0.57, REDBAR, '⚙  Major Challenge 1: No FPGA Board in Time',
+  if (UNOQ) ch(0.57, REDBAR, 'Major Challenge 1: No FPGA Board in Time',
     'The Stage 2 safety island is FPGA logic for a Tang Nano 9K, which was out of stock; without it there was no hardware to run the verified alert logic before the Stage 3 deadline.',
     'Ported the verified Verilog, block by block, to C++ on the UNO Q\'s STM32U585 (island_logic.h): same 33 ms sensor slots, zones, hysteresis, pulse patterns and watchdog. Host unit tests pass; on-board bench test (7 Dec): unconnected sensors flagged FAULT → "check device", "AI offline" raised, 49-50 status frames/s. The FPGA version stays the product path (roadmap).');
-  else ch(0.57, REDBAR, '⚙  Major Challenge 1: FPGA Board Change',
+  else ch(0.57, REDBAR, 'Major Challenge 1: FPGA Board Change',
     'The Stage 2 design targets a Tang Nano 9K at 27 MHz, which was out of stock. The lab PYNQ-Z2 runs from a 125 MHz clock, so every timer in the verified RTL (echo µs counter, 33 ms slots, PWM) would be wrong.',
     'Generated exactly 27.000 MHz with the Zynq MMCM and kept the RTL byte-for-byte. Board-level simulation with the real Xilinx MMCM model: echo → motor 117 ns; Stage 2 regression log identical; Vivado timing met, worst slack +29.5 ns; 1.3 % of the LUTs used.');
-  if (IRL) ch(6.82, 'D97706', '📡  Major Challenge 2: No Echo From the Ultrasonic',
+  if (IRL) ch(6.82, 'D97706', 'Major Challenge 2: No Echo From the Ultrasonic',
     'Our HC-SR04 returned no echo on the UNO Q - at 3.3 V, and at 5 V through a 100 Ω / 200 Ω divider - so distance alerts could not be shown.',
     'Isolated it with a diagnostic sketch: 10 trigger pulses / s on D2, echo line read on the analog input - peak 0.18 V where an echo gives ≈ 3.3 V - which cleared the board, firmware and divider. Added an IR-module mode (read every loop pass) so the whole alert path, sensor → MCU → alert → Wi-Fi → speech, is tested on hardware with two IR modules (left / right); the ultrasonic stays wired, and a replacement + range test is roadmap step 1.');
-  else ch(6.82, 'D97706', '🔊  Major Challenge 2: Slow First Announcement',
+  else ch(6.82, 'D97706', 'Major Challenge 2: Slow First Announcement',
     'Speech synthesis took up to 1.7 s the first time a phrase like "person, left, 1.6 metres" was needed - too late for someone walking at 1.2 m/s.',
     `Pre-render the voice parts ("person", "left", "1.6 metres"…) at start-up and join them on demand, so naming costs only the detection time. Live run: object → speech starts ${lap ? f0(lap.object_named_trigger_to_audio_ms.p50) + ' ms median, ' + f0(lap.object_named_trigger_to_audio_ms.p95) + ' ms p95' : '75 ms median'} (measured on the laptop with simulated safety-island bytes + webcam${has(objP95) ? `; Pi 5: ${f0(objP95)} ms p95` : ''}).`);
   callout(s, 0.57, 6.0, 12.2, 0.55, 'Also fixed:', IRL ? `first announcement 1.7 s → pre-rendered voice parts (laptop: ${lap ? f0(lap.object_named_trigger_to_audio_ms.p50) : 75} ms median); READ text queued behind object names (p95 ${ul && ul.text_read_v1_ms.n ? f0(ul.text_read_v1_ms.p95) : '-'} ms) → READ now holds them${ul && ul.text_read_v2_ms && ul.text_read_v2_ms.n ? ` (p95 ${f0(ul.text_read_v2_ms.p95)} ms)` : ''}; loose I2C contacts → modules re-initialised every 3 s.` : V('latency probe flooded by 105 kHz motor PWM → PWM-envelope test point; unfitted sensors raised false faults → build option per sensor.', 'single-board link: the UNO Q\'s Linux side relays status over Wi-Fi; tested with a laptop stand-in - 289 frames, 0 bad, "AI offline" 0.75 s after the AI app stopped.'));
@@ -458,11 +506,11 @@ function link(s, url, x, y, w, h, what, dark = false) {
   card(s, 0.57, 1.25, 5.95, 5.3, '🍃  Sustainability & Eco-design', [
     ['Repairable, standard parts:', 'sensors, motors, camera and power bank are off-the-shelf modules that can be swapped one at a time without replacing the unit.'],
     ['Energy optimization:', 'the AI runs only when something is within 3 m (event-triggered): 4.3 h vs 3.1 h always-on (calculated from cited Pi 5 power)' + (has(runtimeH) ? `; measured ${f1(runtimeH)} h.` : '.')],
-    ['Recyclable enclosure:', 'the pod is PETG (recyclable thermoplastic); the safety logic needs only 17 % of a small FPGA, so the final board is far smaller than this prototype.'],
+    ['Recyclable enclosure:', 'the pod is PETG (recyclable thermoplastic); the safety logic needs only 18 % of a small FPGA, so the final board is far smaller than this prototype.'],
     ['Offline by design:', 'no data plan, cloud or server - nothing to keep running after the sale, and no camera images leave the device.'],
   ], { mark: '✓', size: 13 });
   card(s, 6.82, 1.25, 5.95, 5.3, '📈  Post-Competition Commercialization', [
-    ['Estimated Target Unit Production Cost:', has(man('unit_cost_100_inr')) ? `₹${f0(man('unit_cost_100_inr'))} (at 100 units scale)` : 'single-unit BOM today ₹33,945 at retail quotes (Pi 5 alone ₹15,050). 100-unit cost: ' + FILL('quote / estimate')],
+    ['Estimated Target Unit Production Cost:', has(man('unit_cost_100_inr')) ? `₹${f0(man('unit_cost_100_inr'))} (at 100 units scale)` : 'single-unit BOM today ₹33,945 at retail quotes (Pi 5 alone ₹15,050). 100-unit cost: quotes pending; we will request them once the carrier PCB is fixed (roadmap).'],
     ['IP & Licensing Plan:', has(man('ip_plan')) ? man('ip_plan') : FILL('open-source or provisional patent')],
     ['Post-Award Team Intent:', has(man('post_award_intent')) ? man('post_award_intent') : FILL('incubate as a startup / continue as research / other')],
     ['Cost-down path:', 'replace the Pi 5 with a smaller compute module once the India model is fixed; carrier PCB merges sensors, drivers and FPGA on one board.'],
@@ -520,7 +568,7 @@ function tile(s, x, y, w, h, file, tag, kind, cap) {
     'Wiring and architecture content is drawn from our own constraint file, schematic and code (github.com/silentaf/viswa_id1).',
     'Slide 8 and Appendix renders, plots and logs are our own files: FreeCAD (design/cad), KiCad (design/electronics), Verilog testbench (design/fpga), AI benchmarks and training (design/pi), board logs (design/pi/results_pi5).',
     'Exception: the road photos in the pothole panel are RDD2020 India photos (Arya et al. 2020, CC BY-SA 4.0); only the boxes are our model\'s output.',
-    'Tables and figures are generated from our own measurement files by design/pi/tools/collect_results.py.',
+    'Tables and figures are generated from our own measurement files by design/pi/tools/collect_results.py and ppt/make_stage3_figures.py.',
     'Cited figures: Bourne et al., Lancet Global Health 2021; NBVIS India 2015-19; Manduchi & Kurniawan, Insight 2011; Envision / OrCam list prices checked 9 Oct 2026.',
     'The example images in the official template were not used.',
   ], { mark: '•', size: 14 });

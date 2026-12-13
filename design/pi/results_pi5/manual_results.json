@@ -32,16 +32,14 @@
  "mass_g": null,
  "test_location": "Multimedia Lab, Department of Electronics Engineering, SVNIT Surat",
  "brackets_printed": null,
- "video_url": "https://drive.google.com/file/d/1eSTkAKo8nYrSons50LJUiVMm9yJWaDfX/view?usp=sharing",
- "bench_video_url": null,
  "milestones": {
   "wiring_done": "13/12/2026",
   "bench_tests_done": "14/12/2026",
   "pi5_live_done": "13/12/2026"
  },
  "unit_cost_100_inr": null,
- "ip_plan": null,
- "post_award_intent": null,
+ "ip_plan": "file an Indian provisional patent on the wearable design (safety microcontroller that owns every alert + separate offline AI computer); firmware and app code stay on GitHub for evaluation.",
+ "post_award_intent": "research first: supervised trials with blind users and an O&M instructor at SVNIT; then decide on incubation as a startup once the trials show it works.",
  "link_test": {
   "frames": 836,
   "bad": 0,

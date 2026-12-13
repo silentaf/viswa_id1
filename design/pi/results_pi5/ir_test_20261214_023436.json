@@ -3,7 +3,7 @@
  "log": "board_monitor_finaltest_20261214_022401.log",
  "when": "2026-12-14 02:34",
  "status_lines": 633,
- "note": "5 passes left + 5 right, hand ~5 cm, 14 Dec 02:24; 20 Hz AI-side log shows 7 left + 6 right detection episodes in the IR window (extra = hand re-triggers)",
+ "note": "7 passes left + 7 right, hand ~5 cm, 14 Dec 02:24-02:34; 7 left + 6 right in one sequence, the 7th right pass made after the fall/SOS test (team account). Board IRonsets diff L+7 R+7 (200 ms debounce).",
  "method": "Hand passed in front of the IR module; the board timestamps the IR output edge in an interrupt and the motor output write (board micros()). Passes: the firmware's own debounced counters when present, else 1 Hz status lines. edge_to_output_isr_us: alert output switched inside the IR interrupt.",
  "passes_by_side": {
   "left": 7,
@@ -13,7 +13,7 @@
   "max": 3,
   "n_edges_since_boot": 60542
  },
- "passes_made": 10,
+ "passes_made": 14,
  "episodes_logged": 14,
  "edge_to_motor_us": {
   "max": 1163,

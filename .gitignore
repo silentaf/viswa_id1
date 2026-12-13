@@ -48,3 +48,5 @@ video/build/
 # decks embed the team signature - built from ppt/build_stage3_template_deck.js
 ppt/VisionAid_Stage3_*.pptx
 .~lock.*#
+# drive links and personal notes for the deck
+ppt/private_fields.json
